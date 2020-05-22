@@ -11,6 +11,8 @@ Welcome to the FragmentManager wiki!
     <Application.Resources>         
     </Application.Resources>
 </fragmentManager:ConfigurableApplication>
+***
+
 
 В App.xaml.cs переопределить содержимое.
 Пример:
