@@ -47,8 +47,8 @@ Welcome to the FragmentManager wiki!
 FragmentService.CreateFragment<TestViewModel>("First");
 В XAML указать ContentControl с привязкой данного ключа:
 **Пример:**
-<ContentControl Grid.Column="1"
-                Content="{Binding FragmentService.Fragments[First]}"/>
+`<ContentControl Grid.Column="1"`
+                `Content="{Binding FragmentService.Fragments[First]}"/>`
 
 **Библиотека включает в себя Autofac и Shuriken, что позволяет уйти от INotifyPropertyChanged и использовать DependencyInjection в проекте без прямой инициализации Autofac.**
 
